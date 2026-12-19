@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Literacy Interactives</title>
+<meta name="description" content="Free, open interactive tools for learning how AI and large language models work.">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2321;--muted:#5d6763;--line:#d9ddd8;--accent:#2f5d50;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#121514;--card:#1a1e1c;--ink:#e6ebe8;--muted:#9aa6a0;--line:#2c3330;--accent:#8fcab5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 10px}
+.lede{color:var(--muted);max-width:60ch;margin:0 0 36px}
+h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:36px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+a.card:hover,a.card:focus-visible{border-color:var(--accent);transform:translateY(-2px)}
+a.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card .go{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:var(--accent)}
+.feature{grid-column:1/-1}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>AI Literacy Interactives</h1>
+<p class="lede">Free hands-on tools for learning how AI works. They run in any web browser, with no sign-up and nothing to install. Use them yourself, in class, or in a workshop.</p>
+
+<h2>LLM Literacy Series</h2>
+<div class="grid">
+  <a class="card feature" href="/alff-mirror/"><h3>Series home</h3><p>Seven interactive explorers covering how large language models read, represent, attend to, generate and learn from text.</p><span class="go">Open the series →</span></a>
+  <a class="card" href="/alff-mirror/tokenization_explorer.html"><h3>1. Tokenization</h3><p>How LLMs break text into tokens, across languages.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/embeddings_explorer.html"><h3>2. Embeddings</h3><p>How words become points in a space of meaning, and the bias that space contains.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/attention_explorer.html"><h3>3. Attention</h3><p>How a model decides which words matter to each other.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/context_window_explorer.html"><h3>4. Context window</h3><p>What a model can "see" at once, and what falls out of view.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/temperature_explorer.html"><h3>5. Temperature</h3><p>How randomness shapes what a model says next.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/training_explorer.html"><h3>6. Training</h3><p>How a model learns from data, and who shapes that process.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/parametrization_explorer.html"><h3>7. Model scale</h3><p>What parameters are and what changes as models grow.</p><span class="go">Open →</span></a>
+  <a class="card" href="/alff-mirror/series_process.html"><h3>Companion</h3><p>How these interactives were made.</p><span class="go">Open →</span></a>
+</div>
+
+<h2>History of AI</h2>
+<div class="grid">
+  <a class="card" href="/mycin-console/"><h3>MYCIN Teaching Console</h3><p>Run a consultation with a working reconstruction of Stanford's 1970s medical expert system and see its rules, certainty factors and explanations.</p><span class="go">Open →</span></a>
+</div>
+
+<h2>Ideas in education</h2>
+<div class="grid">
+  <a class="card" href="/deschooling/"><h3>Why Deschool?</h3><p>An interactive guide to Ivan Illich's case against compulsory schooling. Test it against your own learning, sort institutions on his spectrum, and push back.</p><span class="go">Open →</span></a>
+</div>
+
+<footer>
+  <p><strong>Credits.</strong> The LLM Literacy Series is by Fletcher G.W. Christensen: Christensen, F.G.W. (2026). <em>LLM Literacy Series</em>. Department of Mathematics &amp; Statistics, University of New Mexico. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. It is mirrored here with the analytics removed and an attribution notice added. <em>Why Deschool?</em> is an independent guide to Illich's <em>Deschooling Society</em> (1971) and does not reproduce the book. The MYCIN console is a teaching demo, and its drugs and doses are not medical advice.</p>
+</footer>
+</main>
+</body>
+</html>

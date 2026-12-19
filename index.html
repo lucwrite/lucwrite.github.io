@@ -2,62 +2,49 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Literacy Interactives</title>
-<meta name="description" content="Free, open interactive tools for learning how AI and large language models work.">
-<style>
-:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2321;--muted:#5d6763;--line:#d9ddd8;--accent:#2f5d50;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#121514;--card:#1a1e1c;--ink:#e6ebe8;--muted:#9aa6a0;--line:#2c3330;--accent:#8fcab5}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:880px;margin:0 auto;padding:48px 20px 64px}
-h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 10px}
-.lede{color:var(--muted);max-width:60ch;margin:0 0 36px}
-h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:36px 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
-a.card:hover,a.card:focus-visible{border-color:var(--accent);transform:translateY(-2px)}
-a.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.card h3{margin:0 0 6px;font-size:17px}
-.card p{margin:0;color:var(--muted);font-size:14.5px}
-.card .go{display:inline-block;margin-top:12px;font-size:14px;font-weight:600;color:var(--accent)}
-.feature{grid-column:1/-1}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
-footer a{color:inherit}
-@media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lucas Wright, Senior Educational Consultant at UBC. Educational development, learning technology and critical AI literacy.">
+<meta name="author" content="Lucas Wright">
+<meta name="theme-color" content="#ffffff">
+<title>Lucas Wright | Educational Developer and AI Literacy, UBC</title>
+<link rel="canonical" href="https://lucwrite.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Lucas Wright">
+<meta property="og:title" content="Lucas Wright | Educational Developer and AI Literacy, UBC">
+<meta property="og:description" content="Lucas Wright, Senior Educational Consultant at UBC. Educational development, learning technology and critical AI literacy.">
+<meta property="og:url" content="https://lucwrite.github.io/">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lucas Wright | Educational Developer and AI Literacy, UBC">
+<meta name="twitter:description" content="Lucas Wright, Senior Educational Consultant at UBC. Educational development, learning technology and critical AI literacy.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://lucwrite.github.io/#person", "name": "Lucas Wright", "url": "https://lucwrite.github.io/", "jobTitle": "Senior Educational Consultant", "description": "Educational developer at the University of British Columbia working in learning technology, faculty development and critical AI literacy.", "worksFor": {"@type": "Organization", "name": "Centre for Teaching, Learning and Technology, University of British Columbia", "url": "https://ctlt.ubc.ca/"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of British Columbia"}, {"@type": "CollegeOrUniversity", "name": "Simon Fraser University"}], "address": {"@type": "PostalAddress", "addressLocality": "Vancouver", "addressRegion": "BC", "addressCountry": "CA"}, "knowsAbout": ["Generative AI in education", "Critical AI literacy", "Educational development", "Faculty development", "Learning technology", "Assessment design", "Universal Design for Learning", "Open education", "Open educational resources", "ePortfolios", "Instructional Skills Workshop", "Self-directed learning"], "sameAs": ["https://ctlt.ubc.ca/2022/11/03/lucas-wright/", "https://ca.linkedin.com/in/lucwright", "https://champions.open.ubc.ca/lucas-wright/", "https://events.ctlt.ubc.ca/people/2661/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://lucwrite.github.io/#website", "name": "Lucas Wright", "url": "https://lucwrite.github.io/", "author": {"@id": "https://lucwrite.github.io/#person"}, "inLanguage": "en-CA"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "name": "Lucas Wright", "url": "https://lucwrite.github.io/", "mainEntity": {"@id": "https://lucwrite.github.io/#person"}, "isPartOf": {"@id": "https://lucwrite.github.io/#website"}}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-<main>
-<h1>AI Literacy Interactives</h1>
-<p class="lede">Free hands-on tools for learning how AI works. They run in any web browser, with no sign-up and nothing to install. Use them yourself, in class, or in a workshop.</p>
-
-<h2>LLM Literacy Series</h2>
-<div class="grid">
-  <a class="card feature" href="/alff-mirror/"><h3>Series home</h3><p>Seven interactive explorers covering how large language models read, represent, attend to, generate and learn from text.</p><span class="go">Open the series →</span></a>
-  <a class="card" href="/alff-mirror/tokenization_explorer.html"><h3>1. Tokenization</h3><p>How LLMs break text into tokens, across languages.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/embeddings_explorer.html"><h3>2. Embeddings</h3><p>How words become points in a space of meaning, and the bias that space contains.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/attention_explorer.html"><h3>3. Attention</h3><p>How a model decides which words matter to each other.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/context_window_explorer.html"><h3>4. Context window</h3><p>What a model can "see" at once, and what falls out of view.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/temperature_explorer.html"><h3>5. Temperature</h3><p>How randomness shapes what a model says next.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/training_explorer.html"><h3>6. Training</h3><p>How a model learns from data, and who shapes that process.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/parametrization_explorer.html"><h3>7. Model scale</h3><p>What parameters are and what changes as models grow.</p><span class="go">Open →</span></a>
-  <a class="card" href="/alff-mirror/series_process.html"><h3>Companion</h3><p>How these interactives were made.</p><span class="go">Open →</span></a>
-</div>
-
-<h2>History of AI</h2>
-<div class="grid">
-  <a class="card" href="/mycin-console/"><h3>MYCIN Teaching Console</h3><p>Run a consultation with a working reconstruction of Stanford's 1970s medical expert system and see its rules, certainty factors and explanations.</p><span class="go">Open →</span></a>
-</div>
-
-<h2>Ideas in education</h2>
-<div class="grid">
-  <a class="card" href="/deschooling/"><h3>Why Deschool?</h3><p>An interactive guide to Ivan Illich's case against compulsory schooling. Test it against your own learning, sort institutions on his spectrum, and push back.</p><span class="go">Open →</span></a>
-</div>
-
-<footer>
-  <p><strong>Credits.</strong> The LLM Literacy Series is by Fletcher G.W. Christensen: Christensen, F.G.W. (2026). <em>LLM Literacy Series</em>. Department of Mathematics &amp; Statistics, University of New Mexico. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. It is mirrored here with the analytics removed and an attribution notice added. <em>Why Deschool?</em> is an independent guide to Illich's <em>Deschooling Society</em> (1971) and does not reproduce the book. The MYCIN console is a teaching demo, and its drugs and doses are not medical advice.</p>
-</footer>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="home">
+<header class="hero">
+<h1>Lucas Wright</h1>
+<p class="role">Senior Educational Consultant, University of British Columbia</p>
+<p class="bio">I work in educational development, learning technology and critical AI literacy. I'm interested in how AI shapes learning, assessment and learner agency.</p>
+<nav class="profiles" aria-label="Professional profiles"><a href="https://ctlt.ubc.ca/2022/11/03/lucas-wright/" rel="noopener">UBC profile</a><a href="https://ca.linkedin.com/in/lucwright" rel="noopener">LinkedIn</a></nav>
+</header>
+<nav class="site-nav" aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/work/">Work</a><a href="/workshops/">Workshops</a><a href="/talks/">Talks</a><a href="/publications/">Publications</a><a href="/research/">Research</a><a href="/about/">About</a></nav>
+<section><h2>Selected work</h2><ul class="items"><li><a href="https://scope.bccampus.ca/course/section.php?id=5517" rel="noopener">10 GenAI Challenge Series</a><span class="meta">BCcampus · Open learning resource</span></li><li><a href="https://ai.ctlt.ubc.ca/author/lucaspractice/" rel="noopener">Student AI Readiness Assessment</a><span class="meta">UBC · Co-developed student resource</span></li><li><a href="https://www.centerforengagedlearning.org/books/online-open-and-equitable-education/section-2/chapter-9/" rel="noopener">Knowing That We Are Not Alone</a><span class="meta">Book chapter with Kari Grain and Charlyn Black · 2024</span></li><li><a href="https://www2.gov.bc.ca/assets/gov/education/post-secondary-education/institution-resources-administration/digital-learning-strategy/draft_v1_-_model_principles_and_guidelines_for_the_use_of_ai.pdf" rel="noopener">Model Principles and Guidelines for the Use of AI</a><span class="meta">B.C. post-secondary AI Policy Working Group · Contributor</span></li><li><a href="https://champions.open.ubc.ca/lucas-wright/" rel="noopener">Teaching with WordPress and open education</a><span class="meta">UBC · Open Champion, 2019</span></li></ul>
+<p class="note"><a href="/work/">Browse all projects and resources</a></p></section>
+<section><h2>Talks &amp; workshops</h2><ul class="items"><li><a href="https://bccampus.ca/wp-content/uploads/2024/05/2.1.DLS-Forum-GenAI-Sea-Change-Wright-Transcript.pdf" rel="noopener">GenAI: A Sea Change in Teaching and Learning</a><span class="meta">BCcampus Digital Learning Strategy Forum · Keynote, 2024</span></li><li><a href="https://aishowcase.trubox.ca/event-details/" rel="noopener">Currents of Change</a><span class="meta">Thompson Rivers University · AI Showcase keynote</span></li><li><a href="https://ai.ctlt.ubc.ca/replay-developing-critical-generative-ai-literacy-through-challenge-based-activities/" rel="noopener">Developing Critical GenAI Literacy</a><span class="meta">UBC · Workshop and resources</span></li></ul>
+<p class="note"><a href="/talks/">All talks</a> · <a href="/workshops/">Workshop catalogue</a> · <a href="/workshops/materials/">Slides and worksheets</a></p></section>
+<section><h2>Background</h2>
+<p>M.Ed. in Adult Education and B.Ed., UBC. Former BCcampus Open Education Advisor. Instructional Skills Workshop facilitator and trainer.</p>
+<p class="note"><a href="/about/">More about my background</a></p></section>
+<footer class="site-footer"><p>Vancouver, British Columbia · <a href="https://ca.linkedin.com/in/lucwright" rel="noopener">Get in touch</a></p>
+<p>Personal site. Views are my own.</p></footer>
 </main>
 </body>
 </html>
