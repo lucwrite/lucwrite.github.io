@@ -61,3 +61,4 @@ p.note:not(:has(a:only-child)) { color: var(--muted); font-size: 0.9rem; }
   main { padding-top: 48px; }
   h1, .hero h1 { font-size: 1.75rem; }
 }
+.faq{margin:0}.faq dt{font-weight:600;margin-top:1.1em}.faq dd{margin:.25em 0 0;color:inherit}
