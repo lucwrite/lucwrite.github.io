@@ -1,0 +1,32 @@
+# After each push, tell IndexNow (Bing, which feeds ChatGPT search and Copilot, plus Yandex,
+# Seznam, Naver) which pages changed, so updates are picked up in hours instead of weeks.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml"]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Wait for GitHub Pages to publish
+        run: sleep 90
+      - name: Submit changed URLs
+        run: |
+          HOST=lucwrite.github.io
+          KEY=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            URLS=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//')
+          else
+            URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^404.html$' \
+              | sed -E 's#(^|/)index\.html$#\1#' | sed "s#^#https://$HOST/#")
+          fi
+          [ -z "$URLS" ] && { echo "No page changes"; exit 0; }
+          echo "$URLS"
+          JSON=$(printf '%s\n' "$URLS" | jq -R . | jq -s --arg h "$HOST" --arg k "$KEY" \
+            '{host:$h,key:$k,keyLocation:"https://\($h)/\($k).txt",urlList:.}')
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json; charset=utf-8" -d "$JSON"
